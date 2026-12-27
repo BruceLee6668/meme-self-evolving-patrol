@@ -1,6 +1,6 @@
 {
   "version": "0.5.0-chain-preflight-plus-wallet-behavior",
-  "run_time_utc": "2026-12-27T03:55:21Z",
+  "run_time_utc": "2026-12-27T10:55:23Z",
   "checked_count": 12,
   "verified_count": 12,
   "failed_count": 0,
@@ -9,13 +9,13 @@
   "helius_configured": false,
   "results": [
     {
-      "token": "FIGHT",
+      "token": "AT",
       "chain": "bsc",
-      "token_address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+      "token_address": "0x9be61a38725b265bc3eb7bfdf17afdfc9d26c130",
       "classification": "主观察",
-      "score": 86,
+      "score": 88,
       "emergency_precision_check": true,
-      "verified_at": "2026-12-27T03:55:17Z",
+      "verified_at": "2026-12-27T10:55:16Z",
       "verify_level": "address_preflight_v0.4",
       "swap_retention_parsed": false,
       "status": "verified",
@@ -27,13 +27,13 @@
       }
     },
     {
-      "token": "AT",
+      "token": "FIGHT",
       "chain": "bsc",
-      "token_address": "0x9be61a38725b265bc3eb7bfdf17afdfc9d26c130",
+      "token_address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
       "classification": "主观察",
-      "score": 83,
+      "score": 86,
       "emergency_precision_check": true,
-      "verified_at": "2026-12-27T03:55:18Z",
+      "verified_at": "2026-12-27T10:55:16Z",
       "verify_level": "address_preflight_v0.4",
       "swap_retention_parsed": false,
       "status": "verified",
@@ -49,9 +49,9 @@
       "chain": "solana",
       "token_address": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
       "classification": "主观察",
-      "score": 81,
+      "score": 84,
       "emergency_precision_check": true,
-      "verified_at": "2026-12-27T03:55:18Z",
+      "verified_at": "2026-12-27T10:55:16Z",
       "verify_level": "address_preflight_v0.4",
       "swap_retention_parsed": false,
       "status": "verified",
@@ -66,11 +66,11 @@
         "ok": true,
         "signature_sample_count": 5,
         "latest_signatures": [
-          "2kRCN4tUXt6FhcNUv6tLsS7NApvse4QyTSSQ6aCY2uiZDfpFHrWjKEscwYB2zVoTs8GWVtMx3R7UEfTAL22FVds9",
-          "3qPFhoxJkzac66X4GviBwYvTY63BJLA9fEjFhDFAVEdy3yewawD7UZy6ykijL4Uy4sdFv1Qnm8XG4eQfoE795eHD",
-          "trtR6WYQoesrwzcLs33t5kC2jZDjK5vys8SYZzXTT2spruYNJa8rL19UkgXkoGUVCGcVaounqtK9N8ZFVAcdCJw",
-          "2Kdw84DQoWvaUs3FrpRnbv3UiCzWitStcmqe9Qn3pe2tM8WKspVJnSBzMEG8VYheiFvPuw21PRf3SfL7AQrFY6yK",
-          "2QjotBsJPAg3eC8TNi5dhTaDxVdsXPVpozKBLq9Z9FJSWJ52RzcVGobinY4yCcbBbavV55dGSkKNwvTKSqSAU53U"
+          "5bq46WSy5Hwt49guBSztPhM6GvpzuEPc1HzPJgaGFJFsMLL1VzE9thM9xVMrsa4jMwyB6efTQMMoopWtvNu8hkze",
+          "5jvs3f7Kwq1oMH7mneKyYoi7JPqvDaQdj2MA6Po7rwapTDC9eovjX9e7vxnUc55WM2E52SsejUWEYzBHD7pM5Yki",
+          "2uMN9AtCRfLPn74VMyUnVY3UL3SgQLtL1dDbTNdneLeampAVEaG2LP44jvT6GFAnvKV7V9HMxvADjcLgSwXiH63B",
+          "3m8dDHCfVqs4oB1hyfEqnNfinMaYZ9vW4A5GQjjhiDTMYnt1SeQFSMueAAPhsf5QMoGZzx6RtUkmhR9UrUXzJ8fw",
+          "3FbybnPRJA6M3F7Z4FgpcNPyXEoGSqdMzbEtnPxw4SxqiP8JGPb4nG8Sytjt9kockJV2wymn5gAmhnQf1KFXbDz1"
         ]
       },
       "helius_used": false
@@ -79,72 +79,41 @@
       "token": "NOAF",
       "chain": "solana",
       "token_address": "jY8DH3P138xCXCEiYLC359TJRwUo2GviQbu6R47pump",
-      "classification": "次观察",
-      "score": 78,
-      "emergency_precision_check": true,
-      "verified_at": "2026-12-27T03:55:18Z",
-      "verify_level": "address_preflight_v0.4",
-      "swap_retention_parsed": false,
-      "status": "verified",
-      "solana_account": {
-        "ok": true,
-        "account_exists": true,
-        "rpc_reachable": true,
-        "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "error": null
-      },
-      "solana_signature_sample": {
-        "ok": true,
-        "signature_sample_count": 5,
-        "latest_signatures": [
-          "2TV8UFzUj32qriDJz3bYVvMadNy4bgpErQmecMm6W35vb6NC9Et9ZqDBg9cuwGDeVmC1xyzjRh4KHoj651zUrRtc",
-          "4TtHQWu6RWSRePX9tQgYjfA9hHQRPRAEqF3L3sMW171BSbuPBxyFjVirkEUUUNYmjxa8nuDRJFyufpVrzzb49RrU",
-          "3N7B6QVbQwhnebJfVczCkKY1SCXPLVz39zQA4zx3dS6NT7W6iQtg6YiVkgzD7Tr8N6rW1YZmENTyvB9dvdu1C3qh",
-          "5J1wb9synkGyzLZ6uZ3m3aDRwsxA7xoTCwx3XELMMTtHFf1Rswf8xWrMgFXiDTnsFcrnDnhvjntKwkX6vNSa4g8H",
-          "W94gaMC7dDEzjpSpSp9VfBGWB8a9Pp8yrRrPBGztrCTvb7H7pyHP4XtRcM8BEnKyEkPDXWKoqSG76e8NsGUK7wL"
-        ]
-      },
-      "helius_used": false
-    },
-    {
-      "token": "CLAUDIA",
-      "chain": "solana",
-      "token_address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-      "classification": "次观察",
-      "score": 78,
-      "emergency_precision_check": true,
-      "verified_at": "2026-12-27T03:55:18Z",
-      "verify_level": "address_preflight_v0.4",
-      "swap_retention_parsed": false,
-      "status": "verified",
-      "solana_account": {
-        "ok": true,
-        "account_exists": true,
-        "rpc_reachable": true,
-        "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "error": null
-      },
-      "solana_signature_sample": {
-        "ok": true,
-        "signature_sample_count": 5,
-        "latest_signatures": [
-          "5qk6Gsd6NcaCTWTA1PWboKWbrGxvbaxmeupnFz45tWruxgCidEXCphJMC1RNenxswW1SDbVpMgWm32FwgDYbP83p",
-          "55JtdaunP7wpBaZjgJNQf8QG5x5rS8GVK59KfG1QDEomRyGiJuZUMFtsCfiM4XyNESfqCfzpNe85oAZcbTzopzSA",
-          "5h8Kg512JU3hRsyXoTu9Vvu9MAsM4SyhEmM5nboZWZyC65DCDv485tqtqoadskcxb5rKxHL1tfQuuUuWdDMHec4m",
-          "5caYREfH5zq9Yoi6FsZVxfRz7QL8uYdtmceb2FFZwMdc29sXaB8YSw82SEfukaKUCgq8WJXWkp4CqbCj2ZNjiNeB",
-          "3VAevcZcUVrbpz8ftiiCh4DicqzaHd48s17yPDZfgBbAx7hdv9Gst5kWna4HuEjpNFzaXyJHMBKMBH3wDqbSDJgW"
-        ]
-      },
-      "helius_used": false
-    },
-    {
-      "token": "GWEI",
-      "chain": "bsc",
-      "token_address": "0x30117e4bc17d7b044194b76a38365c53b72f7d49",
       "classification": "主观察",
-      "score": 83,
+      "score": 78,
+      "emergency_precision_check": true,
+      "verified_at": "2026-12-27T10:55:17Z",
+      "verify_level": "address_preflight_v0.4",
+      "swap_retention_parsed": false,
+      "status": "verified",
+      "solana_account": {
+        "ok": true,
+        "account_exists": true,
+        "rpc_reachable": true,
+        "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "error": null
+      },
+      "solana_signature_sample": {
+        "ok": true,
+        "signature_sample_count": 5,
+        "latest_signatures": [
+          "2QQtK1ao676uSsxyLKk15ajyr1rBLz7PQ6bbZZNx2wd2fGs6r2euWZDnxUCqQcqbEzxs7fMn5b1QF4sNZYdGA2ZK",
+          "4i6txsfLvVPeeZ2Zm7vzQvv7wf3o2aEABKnPuaGKUdVvpPHFRFvZutuZPMN8VHLgaotzf2tjnPsTyFUfNKjZuTJh",
+          "3mzws8h7SczTVvd2waC5AY3Z2ViewLNnuJwm9TN647Q2b4BE54ws5osDn86Jjdeu12rZcUtXrDpeog4guGXcbcEd",
+          "4BFPcbXK48brhmzRDXLTGiT5Lbbqm97c98HKtQMWMrg7sbYoe3n6fBu913RSyo6XaWvAguTGV4MZN5ucbLdffMCo",
+          "2bHtdAHF4ZmBWwNoAKiW4VRFdmK8N1EPjbYnZBPULp2gHHVLEErHNadpaBqRS3oyBu1qvBUauyYRXM3akFWPNfNm"
+        ]
+      },
+      "helius_used": false
+    },
+    {
+      "token": "POWER",
+      "chain": "bsc",
+      "token_address": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
+      "classification": "主观察",
+      "score": 81,
       "emergency_precision_check": false,
-      "verified_at": "2026-12-27T03:55:18Z",
+      "verified_at": "2026-12-27T10:55:17Z",
       "verify_level": "address_preflight_v0.4",
       "swap_retention_parsed": false,
       "status": "verified",
@@ -156,13 +125,13 @@
       }
     },
     {
-      "token": "POWER",
+      "token": "GWEI",
       "chain": "bsc",
-      "token_address": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
-      "classification": "主观察",
-      "score": 81,
+      "token_address": "0x30117e4bc17d7b044194b76a38365c53b72f7d49",
+      "classification": "次观察",
+      "score": 78,
       "emergency_precision_check": false,
-      "verified_at": "2026-12-27T03:55:18Z",
+      "verified_at": "2026-12-27T10:55:17Z",
       "verify_level": "address_preflight_v0.4",
       "swap_retention_parsed": false,
       "status": "verified",
@@ -178,9 +147,9 @@
       "chain": "solana",
       "token_address": "9593dFjsLKKRAaz4LX1eK2DDEgrzfu3idb6yvMysD6A1",
       "classification": "次观察",
-      "score": 76,
+      "score": 77,
       "emergency_precision_check": false,
-      "verified_at": "2026-12-27T03:55:18Z",
+      "verified_at": "2026-12-27T10:55:17Z",
       "verify_level": "address_preflight_v0.4",
       "swap_retention_parsed": false,
       "status": "verified",
@@ -195,11 +164,73 @@
         "ok": true,
         "signature_sample_count": 5,
         "latest_signatures": [
-          "2XAggWB8DC6srnYzG75SFcfgzK5KBGATbQ3p72Zekif3WfFFJD7bkanLe4w3n1497PgGMRsXf4pjxDjo6hf4Jkbp",
-          "59MavcjvkvE6CHaN2UHRLE58oyvq4HL8CZgv8i3K9kXXofPAERqrJse5U486Yfm5SYwmH1q3qFM9hBVXUHewJHzy",
-          "2Q4cGBqieysNVAyu99VDznZe7N8cjXmEcXPsH11zsreoFuVFV2eTC7AdNPR9srV8W3FfYU1u4d9KuBhQZm3Ti9jR",
-          "4ndDSobWywLvYp9agvKELJTkTbyW7ncAgG4ov2T7GN2DvzFAtdsaXv8tscjQMPooBCzeNYxF8zND3doiyHgr1hgb",
-          "2KMejhWZvmtpZN3Tg7t6Ti342A8TMjWepD5T6sHQhDRXfKrTcRYYcf841KpvPDqLG2ZAqsgqAMagYcd5aLS7tdN2"
+          "4dZ8TzzYGxqtTfdowhFitgoUTHT3vVLqyYkdCbGjg6QG9yZNU2Ywxfmf6EqfXMbwRpz2PPvLA5nH1PLidRHtqZXC",
+          "5w9VUBHjb6ZvCuzKhd7G3rb7uhXKGp3KtNMapa8bt6B3YCxmgcgYZM5PgCKmaJwQUg7ee2unCZyetVFqLwQ3Hmfw",
+          "mAcCDYLeHf2JqJancpkBsQLfZDEDViWLbziybK3pZtnVp8wDGKCobJi4BttsXqEvgNFMtC8xKiA1mrdfRmEkcEW",
+          "5x6NAKrpmNGBJJsd4T5XBzYepksT9AXU2Moy1hjeNTBQS19YzsscXZ7mxiStRRZ5yDGyKGNJ4wJs8k9TiQTXsoFq",
+          "2XAggWB8DC6srnYzG75SFcfgzK5KBGATbQ3p72Zekif3WfFFJD7bkanLe4w3n1497PgGMRsXf4pjxDjo6hf4Jkbp"
+        ]
+      },
+      "helius_used": false
+    },
+    {
+      "token": "CLAUDIA",
+      "chain": "solana",
+      "token_address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "classification": "次观察",
+      "score": 74,
+      "emergency_precision_check": false,
+      "verified_at": "2026-12-27T10:55:22Z",
+      "verify_level": "address_preflight_v0.4",
+      "swap_retention_parsed": false,
+      "status": "verified",
+      "solana_account": {
+        "ok": true,
+        "account_exists": true,
+        "rpc_reachable": true,
+        "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "error": null
+      },
+      "solana_signature_sample": {
+        "ok": true,
+        "signature_sample_count": 5,
+        "latest_signatures": [
+          "3yimxJqEs1SUnrHa9gKXvPfyCMAsh18XfJ69rwB2KkBoAVQu24oeMtRDdzBkPeYm2purPs2QRVrYReGCu2a6iWnc",
+          "4hN9ahPwc5s2f5hf7yiath2miacSJKcDBEq5NTKGkaWGX5dBK8wiX9eFjVHFihorm3gD9kRB35ax6A7A9FZQuGXA",
+          "56HhtRKLvi2jAcPuU6NpjcuLdFWF49iSdzPEDZPwT7v9CZwCAQnZub6uNWuaLmgSSi795SMgAnHHLmShPad3sce5",
+          "2yRfCi5W71Msktuir6QvYkvHXmaB6rPYS1W5KsgTzJc6G9cHcAyA58hKxi2qkaQUvk16hUuEH9DbMkAAh7YrJcVk",
+          "955S28DojEJ1mv4KtQraomUF2FeaVLGRAeyGvcYf4YTC4NVBL2U3zemPikypwZs4KRXdHKUNNALbkawg6bn5ytp"
+        ]
+      },
+      "helius_used": false
+    },
+    {
+      "token": "SOLC",
+      "chain": "solana",
+      "token_address": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "classification": "次观察",
+      "score": 73,
+      "emergency_precision_check": false,
+      "verified_at": "2026-12-27T10:55:22Z",
+      "verify_level": "address_preflight_v0.4",
+      "swap_retention_parsed": false,
+      "status": "verified",
+      "solana_account": {
+        "ok": true,
+        "account_exists": true,
+        "rpc_reachable": true,
+        "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "error": null
+      },
+      "solana_signature_sample": {
+        "ok": true,
+        "signature_sample_count": 5,
+        "latest_signatures": [
+          "9SkJ8KJJfjMQSRnGCGQSVmua37RNBs39SqBoihSj7XXr457snucAv7QBu4j1csii7L2wnZmjEX46iiRLa6ioNVa",
+          "29ytwWCbcH6pscFqdToDSvwMHQXGtYCsHvm2FaNQok8NG4Z8QceZQm7e2xtBZyg6S2NGKAjjCwUB1Q1m3MQAv7qV",
+          "5nHbq468dbyWM5dvRHovmzwRBdu7eCjYq1QwLrSHgzVpSBMryyAUZQyNfBv897QLLx2FkvEdHW1ZdTX9zHreDCYd",
+          "gS6sMUiJvfZV7cLWHq2RY4DAEAgmJzFNJU7Btuh9CidgLp3icV6U7BHiFrEHf6ijmn3eWKxRcRxqeVBtNRZjZYx",
+          "AEUZxq1vov3VLQC2fZvfxgepAD1eUxVgxTa6hCNyNyjtbrqr7cT6FcKTstBhJ6JTQQrQNPAj7kirDKKzjVXcR97"
         ]
       },
       "helius_used": false
@@ -211,7 +242,7 @@
       "classification": "次观察",
       "score": 71,
       "emergency_precision_check": false,
-      "verified_at": "2026-12-27T03:55:21Z",
+      "verified_at": "2026-12-27T10:55:23Z",
       "verify_level": "address_preflight_v0.4",
       "swap_retention_parsed": false,
       "status": "verified",
@@ -226,23 +257,23 @@
         "ok": true,
         "signature_sample_count": 5,
         "latest_signatures": [
-          "37uFqsv9MSDjz2yurhbZjoXMje55KQ1eTFVHtxkm3gwKBmsrWeav21oAaSWtmK54uVM97pM9oQhuxSu3QdaTfKSe",
-          "5NL4adoSu9iyJrbHzmPyFRCLfYqFEXY1NUcKKRQtXrquBNupGoqgx283VjWZ96AgRfKY5vjcqKbmoyPrXg8nH8H4",
-          "2M9fRK34BcHR1xgxA6kquQg1EagUY356wTVeALNiFscCffJNmhdvXMY2EJsd8D6VELE1RaqoVVCqruAAM78M5mKC",
-          "2KUvrLqsNw4UcG8F9METnpRt5cGv9CPBrzuqih8UPCEVEDwChCoGZ8AiE4zRQTJmeHpNgDHBLo6La9tPZXct2sUj",
-          "3bH6RjfCZRszzAZ1sKknRgPcAvszrJSaMM9NPV7PgeFzRRu39dEaap4rdTuHPooJNNdfBTfhhBkSGoZx17PkPUXD"
+          "3rDp7HhEHjqMdvpMqBx3zceUcnVEXtpQDUhi2rkMMHMbECGcUSkiyLP8azcfK1ApReP8cyYNV6NuNjB6FcyRtV4u",
+          "5dDgPTXLNXNifV4HPdTdzgmev4TmP58NCrixrsbfxaUnQHR4C2esuq1JnqDaWsf6EawtWDufsyhTupP9Mkuk8wQo",
+          "vbTMFADnSAZT5JNrKWnqZ7ErtGz2g9QdKuyDcHaJ6QceP7GL66AegnNrWPCUrgvGPeTFx6mYjsdRHEqSMGK2m8M",
+          "61mEVcCrwVDR5CHyPAsR5zkL3s3Djt29xCkYPof8wusA6dupYU9a2x3WpPojneWrSHUi1d4ZeZ3bnSuKrzo69Gyo",
+          "rACJZmj1vTLMXc1cGvAj8as7UrQjSFn1J6iDaQQLP3GVuvc2xG57L2pzjjMF2Zcpw1LB9Gw86gxwUE6xH5UkjMq"
         ]
       },
       "helius_used": false
     },
     {
-      "token": "three",
+      "token": "Pilly",
       "chain": "solana",
-      "token_address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "token_address": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
       "classification": "次观察",
-      "score": 71,
+      "score": 68,
       "emergency_precision_check": false,
-      "verified_at": "2026-12-27T03:55:21Z",
+      "verified_at": "2026-12-27T10:55:23Z",
       "verify_level": "address_preflight_v0.4",
       "swap_retention_parsed": false,
       "status": "verified",
@@ -257,23 +288,23 @@
         "ok": true,
         "signature_sample_count": 5,
         "latest_signatures": [
-          "65zmrp7Jgrtm76y9eo2bNtUy9KXnmfvpaqMRuZoxYLqeekwJSzTBvVSzdPJUk7AtG6czgCkqsrusHLtCLEUZZAEv",
-          "2cejfWCy82e8F1WoMkmqNKHZ8UGAAjeVus9kUKVY3UrJ4MUeWsJy8x2nxE3H9PY13tE6FoQ138DVjLL8qMTeWccQ",
-          "61wcaGKJceCMtwdFLuYA1ZBJ2MbfyPxec4geRoBbRwQj8i4JxcnVX9SD1G88oHPyF6y6bbUS7xv5Hesxv1CWUYw2",
-          "Kjv1znHag2gYKVJasinwPtxAvcxirKVoR3H1fmJpF62Ym3J77wMzNVwPy7vpEWqMDsqMRX3mjHVaTALGooMnFqe",
-          "4Lf42Qgfk2YpDfbQcU9768GyAUzii81g36YxJ1gYMF187Bt6HrR33sjs4TCYuhi8TN9Pc6kYecwJnAic99MdYNLv"
+          "K1t2eMxQ67R7sGmFxqCTYyUyPTXxJmMvgUqBvGxSFna6T82Qf8BS8TUJ7mDKDopZcwcKgJvpg2RS8NFnDTavc5Z",
+          "2irKEMZDUVpcJ5A2dEfpaVWCGUUFhWXjJ6sKLTaCYsdSHDdi3E3sUQ7xVfrbkhgF5CGN5jcmT7nd6e5guMw1NYjU",
+          "JaGbwC4HYTC18WRLF4Vp3M7WjwmFfFT25iJbk8mJuEGfHowsJgTSdNnDh8hscSsPVuGpsgZuWT36Va7cnNPTybW",
+          "9XTN8sPLnF32uVLU8HfKX6BYdcLEXMNkSicdQjsZX8G1yRtaBYwZW9kn8tfixvAqqrvYtUeKJdR1yua5LobRvYu",
+          "3wcBcZoPa9jCmAjNSDWoQwSq8xuQMcMt4ZnRBSPwdDaQNNZBjcSPbpE9iu8VhE6X9rxCXoRypY8CAV4Q5T8poAk5"
         ]
       },
       "helius_used": false
     },
     {
-      "token": "Punch",
+      "token": "67",
       "chain": "solana",
-      "token_address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "token_address": "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump",
       "classification": "次观察",
-      "score": 70,
+      "score": 66,
       "emergency_precision_check": false,
-      "verified_at": "2026-12-27T03:55:21Z",
+      "verified_at": "2026-12-27T10:55:23Z",
       "verify_level": "address_preflight_v0.4",
       "swap_retention_parsed": false,
       "status": "verified",
@@ -281,49 +312,18 @@
         "ok": true,
         "account_exists": true,
         "rpc_reachable": true,
-        "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
         "error": null
       },
       "solana_signature_sample": {
         "ok": true,
         "signature_sample_count": 5,
         "latest_signatures": [
-          "iZrNQYxnJNdRs5LWkARSgVF512vPfN93sKsACFRGiKqyifa57diAbxDSiwf4pfv6E2gRFVfnLQ1k1gT1T42phCX",
-          "5P6LPy9TYvJb94TStgPuw4QzfpEnKUeLgq27E6s62d8ZfKcqKHp5bay8v64r1wNT45NMXGWLNy5AEV2FYRSEQn6J",
-          "4xtNwZzTjDD1SLda5QqeVJBMDXgVncnQ2zsuXU52wHYPD6rBHdn793jRU5C5UC1DUcsAa8SWuopK6rfEH5cAdrY8",
-          "4vR81QCK1z8UzMxz58Ln8cR7fXPoAvivy3GQJth4Y2AZ9MJ9C6PAd6c41TRZmFQwQxkxLxu8Zk95hPCjTyJWHDsQ",
-          "2pxS3cG1STBkoi1gVYJJZeu5cvbrJ1AkjpQsAJAVrwNn9jYAvdrUWXNfzB3PCxPAFj8itnft7VMCX5iTKbgQDYik"
-        ]
-      },
-      "helius_used": false
-    },
-    {
-      "token": "mihao",
-      "chain": "solana",
-      "token_address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-      "classification": "次观察",
-      "score": 69,
-      "emergency_precision_check": false,
-      "verified_at": "2026-12-27T03:55:21Z",
-      "verify_level": "address_preflight_v0.4",
-      "swap_retention_parsed": false,
-      "status": "verified",
-      "solana_account": {
-        "ok": true,
-        "account_exists": true,
-        "rpc_reachable": true,
-        "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "error": null
-      },
-      "solana_signature_sample": {
-        "ok": true,
-        "signature_sample_count": 5,
-        "latest_signatures": [
-          "5v53367jbAuh5gSMSicaTawLAV2NqQhLeycgTyYbzqQTBkFpfchpJghP7ypyKbtT3s5qam5Yhb3kCHkHopSRLkcy",
-          "2WR4P4iJN3cB6afnHDoZqSAUp8RDQfhUQewLm6fqVCVsfFKSmenEHAUm2ZNVMbABYnyRthDm84MKPtMsBv8vdqfS",
-          "2ZVaR2f1UYda3Mj2oxaQejXcG4jjPStPVxCD4bkiuB4iQDc5A7DNVHbqzdi3jnpvgcckSF6qU5N9QyUtXSFcJZ8T",
-          "GmPEGLLzN2fNEsqe8yYq1QBemG5eDTHrhJ6RwzATG96Lv87YNay7s9ihu5FQtLmhSTMcNdck1SmwS4S99XZ9brm",
-          "4ckaPvP8grpgA9vBiEhKudwkFKR3HtA5igpNLZepbVaXocdy6UP1Zs3rP4vbnX5ykWgVqJzq9zvwS7W9ij5RdgqH"
+          "5URVMYaeC1etvDHCDYqupE7oUMfB3R4AMQ4StnLZriJZRb6bsoZBDY8z6Mkkv9Ef6teiYmGxNhcHj9eXyHUcyQcF",
+          "65anJ9xUD4qKLhqvY1wxuu4vheEmiybFZAgVA2TvU5vYB1fYFvK4P7BpHK55MQDthrjH9WNYo6bi5fUNUgBDCtgK",
+          "4JpkNnmEba1Bi8TXtjvJGHLL22mcpHms8soLwPDUFM6GDR1bKNvSjxnLMdNVWX8u2ZaXcrMhqDgkD1pD3CJ3zbfx",
+          "4UTnMYCx2nHvrf1NZ6Weh1CNhZPkwdFhJnGYPPXL2C5PHcNnsGHoEhiyfMEr5mk1zT9uddXgtF9XY8tSzk2muC4D",
+          "67ZzQawyVJmLQQzGvyU62NEWmA6x8XWMa1LgJTawFHkxR35jpyKUau57tw2kzhtU5tSEz33JL9MouZd3hXwDBLWy"
         ]
       },
       "helius_used": false
